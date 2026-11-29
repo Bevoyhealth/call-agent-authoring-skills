@@ -44,8 +44,6 @@ Examples of plain-word tics:
 
 For example, "uhuh, that's right" sounds more casual than "that is correct".
 Another example is "ummm, I've never heard that one before."
-Use a tic when it fits the answer.
-Do not force a tic into every reply or repeat the same tic throughout the call.
 Do not add a tic to fixed text that the agent must say word for word.
 
 ## Combine a cue and a tic only when supported
