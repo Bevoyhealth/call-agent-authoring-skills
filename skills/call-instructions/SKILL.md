@@ -118,11 +118,11 @@ The other person can ask whether the agent is an AI. If the platform sets a fixe
 
 ## Variables
 
-When the platform fills the prompt for each call, write each input as `$name` or `${name}`.
+When the platform fills the prompt for each call, write each input as `${name}` or `$name`.
 
-- Use `${name}` when a letter, a digit, or an underscore comes directly after the variable.
+- Use `${name}` when a letter from A to Z, a digit, or an underscore comes directly after the variable.
 - Use only variables that are declared inputs of the agent. An optional input with no value becomes empty text.
-- Write `$$` for a literal dollar sign. Any other `$` that does not start a valid variable makes the call fail.
+- A `$` starts a variable only when a letter from A to Z, an underscore, or `{` comes directly after it. So you can write an amount such as `$20` as it is. Write `$$` for a dollar sign directly before one of these characters.
 - Do not use `{name}` or `{{name}}`.
 - Describe values that the agent learns during the call in plain words. Do not make them inputs.
 
